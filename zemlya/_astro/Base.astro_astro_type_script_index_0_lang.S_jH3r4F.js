@@ -1,0 +1,1 @@
+import{t}from"./ui.CHgHJW-A.js";t.init();var e=document.querySelector(`[data-rem]`);new ResizeObserver(()=>document.documentElement.classList.toggle(`big`,e.offsetWidth>=26&&innerWidth/e.offsetWidth<62)).observe(e);

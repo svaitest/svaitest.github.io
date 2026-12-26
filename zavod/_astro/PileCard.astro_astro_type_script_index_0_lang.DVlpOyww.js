@@ -1,0 +1,1 @@
+import{E as e,T as r,n,t}from"./store.5oVf_s7d.js";document.addEventListener(`pile`,i=>{let a=i.detail;t(`[data-spec="w"]`).textContent=`${e(a.w)} мм`,t(`[data-spec="l"]`).textContent=`${e(a.l)} мм (${r(a.l)})`,n(`[data-size-link]`).forEach(e=>e.dataset.sizeLink===a.id?e.setAttribute(`aria-current`,`page`):e.removeAttribute(`aria-current`))});

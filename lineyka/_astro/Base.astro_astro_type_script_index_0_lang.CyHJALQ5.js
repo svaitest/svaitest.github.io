@@ -1,1 +1,0 @@
-import{t}from"./ui.CS3teymo.js";import{n}from"./near.GTsdLaLy.js";t.init(),n();var e=document.querySelector(`.menu`);document.addEventListener(`click`,t=>{e.open&&!e.contains(t.target)&&(e.open=!1)}),e.addEventListener(`keydown`,t=>{t.key===`Escape`&&(e.open=!1,e.querySelector(`summary`).focus())});

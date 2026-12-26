@@ -1,0 +1,1 @@
+import{t}from"./ui.Do7gEzr_.js";t.init();var e=document.querySelector(`#toast`),n=matchMedia(`(max-width: 1000px)`);new MutationObserver(()=>{let t=e.firstElementChild,r=n.matches&&t?.textContent?.match(/теперь в списке (.+)$/);r&&(t.textContent=`В списке ${r[1]}`)}).observe(e,{childList:!0});

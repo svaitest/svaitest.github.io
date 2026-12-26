@@ -1,0 +1,1 @@
+import{t}from"./ui.Be8_telZ.js";import{n}from"./near.B1UsSTXE.js";t.init(),n();var e=document.querySelector(`.menu`);document.addEventListener(`click`,t=>{e.open&&!e.contains(t.target)&&(e.open=!1)}),e.addEventListener(`keydown`,t=>{t.key===`Escape`&&(e.open=!1,e.querySelector(`summary`).focus())});
