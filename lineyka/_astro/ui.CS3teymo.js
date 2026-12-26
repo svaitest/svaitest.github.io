@@ -1,0 +1,1 @@
+import{b as e,f as t}from"./ui.63at4XtJ.js";var n=e({name:`ПК Нима`,storageKey:`nima-lineyka-list`,phone:null,email:null,messengers:[{type:`whatsapp`,label:`WhatsApp`,url:null},{type:`telegram`,label:`Telegram`,url:null},{type:`vk`,label:`ВКонтакте`,url:null}],delivery:null,hours:null,warehouse:null,mapUrl:null}),r=t(n);export{r as t};

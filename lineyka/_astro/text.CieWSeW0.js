@@ -1,0 +1,1 @@
+var e={welded:`Сварная`,"cast-tip":`Литая`,"screw-tip":`Шуруп`},t=e=>`<label class="chip"><input type="radio" autocomplete="off" name="c-${e.group}" value="${e.value}"${e.checked?` checked`:``} aria-label="${e.aria}"><span>${e.label}</span></label>`;export{t as n,e as t};

@@ -1,0 +1,1 @@
+import{f as e,l as t}from"./ui.QUI-1pSC.js";var n=e({name:`ПК Нима`,storageKey:`nima-3d-list`,phone:null,email:null,messengers:[{type:`whatsapp`,label:`WhatsApp`,url:null},{type:`telegram`,label:`Telegram`,url:null},{type:`vk`,label:`ВКонтакте`,url:null}],delivery:null,hours:null,warehouse:null,mapUrl:null}),r=t(n);export{r as t};

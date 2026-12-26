@@ -1,0 +1,1 @@
+var e=e=>t=>`<label class="chip"><input type="radio" name="${e}-${t.group}" value="${t.value}"${t.checked?` checked`:``} aria-label="${t.aria}"><span>${t.label}</span></label>`;export{e as t};

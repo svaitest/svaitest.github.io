@@ -1,0 +1,1 @@
+import{h as e,r as n}from"./ui.BDlwp4zI.js";import{t}from"./ui.dmsmpeZr.js";n(t,e(`[data-delivery]`));
